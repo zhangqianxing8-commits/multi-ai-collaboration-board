@@ -1,0 +1,5 @@
+config.json
+*.key
+.env
+board.jsonl
+__pycache__/
